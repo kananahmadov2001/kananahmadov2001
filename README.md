@@ -12,7 +12,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 
 <img src="./images/education-v9.svg" width="100%" alt="Washington University in St. Louis: MS Computer Science, 2025 to 2026, and BS Computer Engineering, 2023 to 2025. Augustana University: BA Mathematics and Physics, 2020 to 2023.">
 
-## Selected Projects
+## Things I Have Built
 
 <!-- multi-agent -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/multi-agent.svg" width="100%" alt="Multi-agent conflict resolution: Untangles agents whose separate plans collide, comparing classic search, an LLM and a mix. Conflict-Based Search, LLMs."></a>
