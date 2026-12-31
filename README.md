@@ -1,16 +1,45 @@
-## Hi there 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="./images/hero-dark.svg"><img src="./images/hero-light.svg" width="100%" alt="Kanan Ahmadov, Software Engineer"></picture>
 
-<!--
-**kananahmadov2001/kananahmadov2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Kanan! 👋
 
-Here are some ideas to get you started:
+Passionate about solving complex problems at the intersection of software engineering, mathematics, and artificial intelligence. Recently developed a strong interest in financial markets, quantitative finance, and the application of mathematical and computational methods to financial modeling and algorithmic trading.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./images/interests-v2-dark.svg"><img src="./images/interests-v2-light.svg" width="100%" alt="Four animated figures: software engineering, mathematics, artificial intelligence and quantitative finance"></picture>
+
+## Education
+
+<img src="./images/education-v9.svg" width="100%" alt="Washington University in St. Louis: MS Computer Science, 2025 to 2026, and BS Computer Engineering, 2023 to 2025. Augustana University: BA Mathematics and Physics, 2020 to 2023.">
+
+## Selected Projects
+
+<!-- multi-agent -->
+<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/multi-agent.svg" width="100%" alt="Multi-agent conflict resolution: Untangles agents whose separate plans collide, comparing classic search, an LLM and a mix. Conflict-Based Search, LLMs."></a>
+
+<!-- birds-eye-view -->
+<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/birds-eye-view.svg" width="100%" alt="Bird’s-eye view perception: Turns 8 uncalibrated phone photos into a 360° minimap of the street, with no training. PyTorch, OpenCV, Grounding DINO."></a>
+
+<!-- lane-navigation -->
+<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/lane-navigation.svg" width="100%" alt="ML lane navigation and parking: A Raspberry Pi car that follows its lane and spots open parking spaces by camera. OpenCV, YOLOv5, ROS, Python."></a>
+
+<!-- arch-design -->
+<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/arch-design.svg" width="100%" alt="ARCH Design shipping tools: Estimates shipping, writes packing documents and flags oversize or fragile pieces. Java, Spring Boot, PostgreSQL."></a>
+
+<!-- news-sentiment -->
+<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/news-sentiment.svg" width="100%" alt="News sentiment pipeline: Streams 1,000+ articles an hour, matches each one to a company and scores its sentiment. Kafka, Spark, Snowflake, Python."></a>
+
+<!-- pausepoint -->
+<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/pausepoint.svg" width="100%" alt="PausePoint AI: Turns uploaded videos into summaries and interactive quizzes, on a serverless pipeline. FastAPI, AWS Lambda, Terraform."></a>
+
+## Skills
+
+**Languages:** Java, Python, C/C++, JavaScript/TypeScript, SQL, Ruby, Go, Swift, HTML/CSS
+
+**Frameworks:** React, Next.js, Spring Boot, Ruby on Rails, Node.js/Express, GraphQL, FastAPI, Flask, Django
+
+**Cloud & Infra:** AWS (EC2, S3, Lambda), Terraform, Docker, Kubernetes, PostgreSQL, MongoDB, CI/CD, Git, Linux, Agile/Scrum, Jira
+
+**ML & Data:** PyTorch, scikit-learn, OpenCV, Pandas, NumPy, Apache Spark, Apache Kafka, Snowflake, Airflow
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./images/paths-dark.svg"><img src="./images/paths-light.svg" width="100%" alt="Animated Monte Carlo price paths fanning out from a single point"></picture>
