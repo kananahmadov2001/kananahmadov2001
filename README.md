@@ -12,10 +12,10 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 
 <img src="./images/education-v9.svg" width="100%" alt="Washington University in St. Louis: MS Computer Science, 2025 to 2026, and BS Computer Engineering, 2023 to 2025. Augustana University: BA Mathematics and Physics, 2020 to 2023.">
 
-## Things I Have Built
+## Selected Projects
 
 <!-- multi-agent -->
-<a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v4.svg" width="100%" alt="Multi-Agent Conflict Resolution: Spots when AI agents' plans collide and fixes them automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
+<a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v5.svg" width="100%" alt="Multi-Agent Conflict Resolution: Coordinates AI agents that each plan on their own, spotting when their plans collide and fixing the conflicts automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
 
 <!-- birds-eye-view -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/birds-eye-view.svg" width="100%" alt="Bird’s-eye view perception: Turns 8 uncalibrated phone photos into a 360° minimap of the street, with no training. PyTorch, OpenCV, Grounding DINO."></a>
