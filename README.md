@@ -8,10 +8,6 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./images/interests-v2-dark.svg"><img src="./images/interests-v2-light.svg" width="100%" alt="Four animated figures: software engineering, mathematics, artificial intelligence and quantitative finance"></picture>
 
-## Education
-
-<img src="./images/education-v9.svg" width="100%" alt="Washington University in St. Louis: MS Computer Science, 2025 to 2026, and BS Computer Engineering, 2023 to 2025. Augustana University: BA Mathematics and Physics, 2020 to 2023.">
-
 ## Selected Projects
 
 <!-- multi-agent -->
