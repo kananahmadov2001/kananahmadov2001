@@ -13,7 +13,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- multi-agent -->
 <a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v5.svg" width="100%" alt="Multi-Agent Conflict Resolution: Coordinates AI agents that each plan on their own, spotting when their plans collide and fixing the conflicts automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
 
-📄 [Read the paper](https://github.com/kananahmadov2001/Multi-Agent-Systems/blob/main/CSE_5106_Project_Final_Report.pdf)
+<a href="https://raw.githubusercontent.com/kananahmadov2001/Multi-Agent-Systems/main/CSE_5106_Project_Final_Report.pdf"><img src="./images/paper-multi-agent-v2.svg" width="100%" alt="Download the paper: Centralized Conflict Resolution for Independently Planning Agents (PDF)"></a>
 
 <!-- arch-design -->
 <a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
@@ -26,6 +26,8 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 
 <!-- news-sentiment -->
 <a href="https://github.com/kananahmadov2001/News-Driven-Company-Sentiment-Pipeline"><img src="./images/news-sentiment-v2.svg" width="100%" alt="News-Driven Company Sentiment Pipeline: Streaming data pipeline that turned 10,800+ articles into sentiment insights on 12 top companies, refreshed every 5 minutes, to help explore how news affects stocks. Python, Kafka, Spark, Snowflake, SQL."></a>
+
+<a href="https://raw.githubusercontent.com/kananahmadov2001/News-Driven-Company-Sentiment-Pipeline/main/Paper.pdf"><img src="./images/paper-news-sentiment-v2.svg" width="100%" alt="Download the paper: News-Driven Company Sentiment Pipeline (PDF)"></a>
 
 <!-- pausepoint -->
 <a href="https://github.com/kananahmadov2001/PausePoint-AI"><img src="./images/pausepoint-v2.svg" width="100%" alt="PausePoint AI: Cloud-Native Learning Platform: Event-driven AI platform that transforms long videos into concise summaries and interactive quizzes, turning passive watching into active learning. AWS, Terraform, Docker, Kubernetes, FastAPI."></a>
