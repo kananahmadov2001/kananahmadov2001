@@ -13,6 +13,8 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- multi-agent -->
 <a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v5.svg" width="100%" alt="Multi-Agent Conflict Resolution: Coordinates AI agents that each plan on their own, spotting when their plans collide and fixing the conflicts automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
 
+📄 [Read the paper](https://github.com/kananahmadov2001/Multi-Agent-Systems/blob/main/CSE_5106_Project_Final_Report.pdf)
+
 <!-- arch-design -->
 <a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
 
