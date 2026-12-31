@@ -17,14 +17,14 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- multi-agent -->
 <a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v5.svg" width="100%" alt="Multi-Agent Conflict Resolution: Coordinates AI agents that each plan on their own, spotting when their plans collide and fixing the conflicts automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
 
+<!-- arch-design -->
+<a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
+
 <!-- birds-eye-view -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/birds-eye-view.svg" width="100%" alt="Bird’s-eye view perception: Turns 8 uncalibrated phone photos into a 360° minimap of the street, with no training. PyTorch, OpenCV, Grounding DINO."></a>
 
 <!-- lane-navigation -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/lane-navigation.svg" width="100%" alt="ML lane navigation and parking: A Raspberry Pi car that follows its lane and spots open parking spaces by camera. OpenCV, YOLOv5, ROS, Python."></a>
-
-<!-- arch-design -->
-<a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
 
 <!-- news-sentiment -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/news-sentiment.svg" width="100%" alt="News sentiment pipeline: Streams 1,000+ articles an hour, matches each one to a company and scores its sentiment. Kafka, Spark, Snowflake, Python."></a>
