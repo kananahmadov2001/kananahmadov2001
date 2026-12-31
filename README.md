@@ -15,7 +15,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 ## Things I Have Built
 
 <!-- multi-agent -->
-<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/multi-agent.svg" width="100%" alt="Multi-agent conflict resolution: Untangles agents whose separate plans collide, comparing classic search, an LLM and a mix. Conflict-Based Search, LLMs."></a>
+<a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v4.svg" width="100%" alt="Multi-Agent Conflict Resolution: Spots when AI agents' plans collide and fixes them automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
 
 <!-- birds-eye-view -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/birds-eye-view.svg" width="100%" alt="Bird’s-eye view perception: Turns 8 uncalibrated phone photos into a 360° minimap of the street, with no training. PyTorch, OpenCV, Grounding DINO."></a>
