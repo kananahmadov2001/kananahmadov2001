@@ -24,7 +24,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/lane-navigation.svg" width="100%" alt="ML lane navigation and parking: A Raspberry Pi car that follows its lane and spots open parking spaces by camera. OpenCV, YOLOv5, ROS, Python."></a>
 
 <!-- arch-design -->
-<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/arch-design.svg" width="100%" alt="ARCH Design shipping tools: Estimates shipping, writes packing documents and flags oversize or fragile pieces. Java, Spring Boot, PostgreSQL."></a>
+<a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
 
 <!-- news-sentiment -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/news-sentiment.svg" width="100%" alt="News sentiment pipeline: Streams 1,000+ articles an hour, matches each one to a company and scores its sentiment. Kafka, Spark, Snowflake, Python."></a>
