@@ -24,7 +24,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <a href="https://github.com/kananahmadov2001/BEV-Mapping-360-Minimap-from-Street-Level-Views"><img src="./images/birds-eye-view-v2.svg" width="100%" alt="Bird's-Eye View Perception for Autonomous Driving: Combines four AI vision models to turn eight phone photos into a 360° overhead map of nearby cars, people and road signs. Python, PyTorch, OpenCV, Hugging Face."></a>
 
 <!-- lane-navigation -->
-<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/lane-navigation.svg" width="100%" alt="ML lane navigation and parking: A Raspberry Pi car that follows its lane and spots open parking spaces by camera. OpenCV, YOLOv5, ROS, Python."></a>
+<a href="https://sites.wustl.edu/lanenavigationandparkingsystem/"><img src="./images/lane-navigation-v3.svg" width="100%" alt="ML-Powered Lane Navigation and Parking System for Autonomous Driving: Vision-guided self-driving car that tracks lanes and detects parking spaces in real time from a single onboard camera. Python, OpenCV, YOLOv5, ROS, Raspberry Pi."></a>
 
 <!-- news-sentiment -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/news-sentiment.svg" width="100%" alt="News sentiment pipeline: Streams 1,000+ articles an hour, matches each one to a company and scores its sentiment. Kafka, Spark, Snowflake, Python."></a>
