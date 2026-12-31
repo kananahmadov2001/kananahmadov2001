@@ -30,7 +30,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <a href="https://github.com/kananahmadov2001/News-Driven-Company-Sentiment-Pipeline"><img src="./images/news-sentiment-v2.svg" width="100%" alt="News-Driven Company Sentiment Pipeline: Streaming data pipeline that turned 10,800+ articles into sentiment insights on 12 top companies, refreshed every 5 minutes, to help explore how news affects stocks. Python, Kafka, Spark, Snowflake, SQL."></a>
 
 <!-- pausepoint -->
-<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/pausepoint.svg" width="100%" alt="PausePoint AI: Turns uploaded videos into summaries and interactive quizzes, on a serverless pipeline. FastAPI, AWS Lambda, Terraform."></a>
+<a href="https://github.com/kananahmadov2001/PausePoint-AI"><img src="./images/pausepoint-v2.svg" width="100%" alt="PausePoint AI: Cloud-Native Learning Platform: Event-driven AI platform that transforms long videos into concise summaries and interactive quizzes, turning passive watching into active learning. AWS, Terraform, Docker, Kubernetes, FastAPI."></a>
 
 ## Skills
 
