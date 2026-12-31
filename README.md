@@ -32,6 +32,9 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- pausepoint -->
 <a href="https://github.com/kananahmadov2001/PausePoint-AI"><img src="./images/pausepoint-v2.svg" width="100%" alt="PausePoint AI: Cloud-Native Learning Platform: Event-driven AI platform that transforms long videos into concise summaries and interactive quizzes, turning passive watching into active learning. AWS, Terraform, Docker, Kubernetes, FastAPI."></a>
 
+<!-- teamup -->
+<a href="https://github.com/kananahmadov2001/TeamUp-WashU"><img src="./images/teamup.svg" width="100%" alt="TeamUp WashU: Student Collaboration App: All-in-one iOS app that unites project tracking, a deadline calendar and real-time chat, helping student teams stay in sync from kickoff to deadline. Swift, UIKit, Firebase, Firestore, Xcode."></a>
+
 ## Skills
 
 **Languages:** Java, Python, C/C++, JavaScript/TypeScript, SQL, Ruby, Go, Swift, HTML/CSS
