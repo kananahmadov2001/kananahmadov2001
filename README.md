@@ -21,7 +21,7 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
 
 <!-- birds-eye-view -->
-<a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/birds-eye-view.svg" width="100%" alt="Bird’s-eye view perception: Turns 8 uncalibrated phone photos into a 360° minimap of the street, with no training. PyTorch, OpenCV, Grounding DINO."></a>
+<a href="https://github.com/kananahmadov2001/BEV-Mapping-360-Minimap-from-Street-Level-Views"><img src="./images/birds-eye-view-v2.svg" width="100%" alt="Bird's-Eye View Perception for Autonomous Driving: Combines four AI vision models to turn eight phone photos into a 360° overhead map of nearby cars, people and road signs. Python, PyTorch, OpenCV, Hugging Face."></a>
 
 <!-- lane-navigation -->
 <a href="https://github.com/kananahmadov2001?tab=repositories"><img src="./images/lane-navigation.svg" width="100%" alt="ML lane navigation and parking: A Raspberry Pi car that follows its lane and spots open parking spaces by camera. OpenCV, YOLOv5, ROS, Python."></a>
