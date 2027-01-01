@@ -24,6 +24,8 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- lane-navigation -->
 <a href="https://sites.wustl.edu/lanenavigationandparkingsystem/"><img src="./images/lane-navigation-v3.svg" width="100%" alt="ML-Powered Lane Navigation and Parking System for Autonomous Driving: Vision-guided self-driving car that tracks lanes and detects parking spaces in real time from a single onboard camera. Python, OpenCV, YOLOv5, ROS, Raspberry Pi."></a>
 
+<a href="https://raw.githubusercontent.com/kananahmadov2001/ML-Powered-Lane-Navigation-and-Parking-System/main/FinalReport_ESE498.pdf"><img src="./images/paper-lane-navigation.svg" width="100%" alt="Read the paper: Autonomous PiCar, ML-Powered Lane Navigation and Parking System (PDF)"></a>
+
 <!-- news-sentiment -->
 <a href="https://github.com/kananahmadov2001/News-Driven-Company-Sentiment-Pipeline"><img src="./images/news-sentiment-v2.svg" width="100%" alt="News-Driven Company Sentiment Pipeline: Streaming data pipeline that turned 10,800+ articles into sentiment insights on 12 top companies, refreshed every 5 minutes, to help explore how news affects stocks. Python, Kafka, Spark, Snowflake, SQL."></a>
 
