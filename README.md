@@ -39,6 +39,18 @@ Take a look at some of my projects below.
 <!-- teamup -->
 <a href="https://github.com/kananahmadov2001/TeamUp-WashU"><img src="./images/teamup.svg" width="100%" alt="TeamUp WashU: Student Collaboration App: All-in-one iOS app that unites project tracking, a deadline calendar and real-time chat, helping student teams stay in sync from kickoff to deadline. Swift, UIKit, Firebase, Firestore, Xcode."></a>
 
+## Data Analysis Projects
+
+<!-- breast-cancer -->
+<a href="https://github.com/kananahmadov2001/FinalProject-DataMining"><img src="./images/breast-cancer.svg" width="100%" alt="Breast Cancer Diagnosis with Machine Learning: Compares three machine learning models at telling malignant tumors from benign ones, and tests whether simplifying the data with PCA helps or hurts. Python, scikit-learn, Pandas, PCA."></a>
+
+<a href="https://raw.githubusercontent.com/kananahmadov2001/FinalProject-DataMining/main/FinalProject_CSE5104.pdf"><img src="./images/paper-breast-cancer.svg" width="100%" alt="Read the paper: Breast Cancer Diagnosis and Risk Group Classification Using PCA-Enhanced Models (PDF)"></a>
+
+<!-- red-wine -->
+<a href="https://github.com/kananahmadov2001/Red-Wine-Quality-Classification"><img src="./images/red-wine.svg" width="100%" alt="Red Wine Quality Classification: Predicts how experts would rate a red wine from its chemistry, comparing neural network, SVM and KNN models on 1,599 wines. Python, scikit-learn, Pandas, Seaborn."></a>
+
+<a href="https://raw.githubusercontent.com/kananahmadov2001/Red-Wine-Quality-Classification/main/Classification_of_Red_Wine_Quality.pdf"><img src="./images/paper-red-wine.svg" width="100%" alt="Read the paper: Classification of Red Wine Quality Data (PDF)"></a>
+
 ## Skills
 
 **Languages:** Java, Python, C/C++, JavaScript/TypeScript, SQL, Ruby, Go, Swift, HTML/CSS
