@@ -6,9 +6,9 @@ Passionate about solving complex problems at the intersection of software engine
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/) or email me at [a.kanan@wustl.edu](mailto:a.kanan@wustl.edu).
 
-Here are some of the things I've built. Take a look! 👇
+Take a look at some of my projects below. 👇
 
-## Selected Projects
+## Things I've Built
 
 <!-- multi-agent -->
 <a href="https://github.com/kananahmadov2001/Multi-Agent-Systems"><img src="./images/multi-agent-v5.svg" width="100%" alt="Multi-Agent Conflict Resolution: Coordinates AI agents that each plan on their own, spotting when their plans collide and fixing the conflicts automatically. Python, LLMs, AI Planning, PDDL, Fast Downward."></a>
