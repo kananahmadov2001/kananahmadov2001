@@ -39,7 +39,12 @@ Take a look at some of my projects below.
 <!-- teamup -->
 <a href="https://github.com/kananahmadov2001/TeamUp-WashU"><img src="./images/teamup.svg" width="100%" alt="TeamUp WashU: Student Collaboration App: All-in-one iOS app that unites project tracking, a deadline calendar and real-time chat, helping student teams stay in sync from kickoff to deadline. Swift, UIKit, Firebase, Firestore, Xcode."></a>
 
-## Data Analysis Projects
+## Math & Data Projects
+
+<!-- tactical -->
+<a href="https://github.com/kananahmadov2001/Tactical-Positioning-Optimization"><img src="./images/tactical.svg" width="100%" alt="Tactical Positioning with Nonlinear Optimization: Finds the best legal move for a game unit by weighing attack, cover and danger, comparing three optimization methods on the same map. Python, SciPy, NumPy, Nonlinear Optimization."></a>
+
+<a href="https://raw.githubusercontent.com/kananahmadov2001/Tactical-Positioning-Optimization/main/Tactical_Positioning_Paper.pdf"><img src="./images/paper-tactical.svg" width="100%" alt="Read the paper: Nonlinear Optimization for Tactical Unit Positioning in Continuous Space (PDF)"></a>
 
 <!-- breast-cancer -->
 <a href="https://github.com/kananahmadov2001/FinalProject-DataMining"><img src="./images/breast-cancer.svg" width="100%" alt="Breast Cancer Diagnosis with Machine Learning: Compares three machine learning models at telling malignant tumors from benign ones, and tests whether simplifying the data with PCA helps or hurts. Python, scikit-learn, Pandas, PCA."></a>
