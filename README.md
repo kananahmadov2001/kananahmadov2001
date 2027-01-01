@@ -18,8 +18,12 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- arch-design -->
 <a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
 
+<a href="https://raw.githubusercontent.com/kananahmadov2001/ARCH-Design/main/CSE4504-FinalPresentation.pdf"><img src="./images/slides-arch-design.svg" width="100%" alt="View the slides: ARCH Design Final Presentation (PDF)"></a>
+
 <!-- birds-eye-view -->
 <a href="https://github.com/kananahmadov2001/BEV-Mapping-360-Minimap-from-Street-Level-Views"><img src="./images/birds-eye-view-v2.svg" width="100%" alt="Bird's-Eye View Perception for Autonomous Driving: Combines four AI vision models to turn eight phone photos into a 360° overhead map of nearby cars, people and road signs. Python, PyTorch, OpenCV, Hugging Face."></a>
+
+<a href="https://raw.githubusercontent.com/kananahmadov2001/BEV-Mapping-360-Minimap-from-Street-Level-Views/main/Birds_Eye_View_Paper.pdf"><img src="./images/paper-birds-eye-view.svg" width="100%" alt="Read the paper: Single-Camera Bird's-Eye View Mapping (PDF)"></a>
 
 <!-- lane-navigation -->
 <a href="https://sites.wustl.edu/lanenavigationandparkingsystem/"><img src="./images/lane-navigation-v3.svg" width="100%" alt="ML-Powered Lane Navigation and Parking System for Autonomous Driving: Vision-guided self-driving car that tracks lanes and detects parking spaces in real time from a single onboard camera. Python, OpenCV, YOLOv5, ROS, Raspberry Pi."></a>
