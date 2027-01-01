@@ -6,8 +6,6 @@ Passionate about solving complex problems at the intersection of software engine
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./images/interests-v2-dark.svg"><img src="./images/interests-v2-light.svg" width="100%" alt="Four animated figures: software engineering, mathematics, artificial intelligence and quantitative finance"></picture>
-
 ## Selected Projects
 
 <!-- multi-agent -->
