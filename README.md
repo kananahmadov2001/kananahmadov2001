@@ -4,7 +4,9 @@
 
 Passionate about solving complex problems at the intersection of software engineering, mathematics, and artificial intelligence. Recently developed a strong interest in financial markets, quantitative finance, and the application of mathematical and computational methods to financial modeling and algorithmic trading.
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
+Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/) or email me at [a.kanan@wustl.edu](mailto:a.kanan@wustl.edu).
+
+Here are some of the things I've built. Take a look! 👇
 
 ## Selected Projects
 
