@@ -6,7 +6,7 @@ Passionate about solving complex problems at the intersection of software engine
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/) or email me at [a.kanan@wustl.edu](mailto:a.kanan@wustl.edu).
 
-Take a look at some of my projects below. 👇
+Take a look at some of my projects below.
 
 ## Things I've Built
 
