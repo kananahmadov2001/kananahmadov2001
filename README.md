@@ -16,8 +16,6 @@ Connect with me on [LinkedIn](https://www.linkedin.com/in/kananahmadov/).
 <!-- arch-design -->
 <a href="https://github.com/kananahmadov2001/ARCH-Design"><img src="./images/arch-design-v4.svg" width="100%" alt="ARCH Design Packing Planner: Desktop app for an art consulting company that plans how to pack framed art into boxes, pallets and crates. Available for Windows and macOS. Java, Swing, JUnit, Gradle, GitHub Actions."></a>
 
-<a href="https://raw.githubusercontent.com/kananahmadov2001/ARCH-Design/main/CSE4504-FinalPresentation.pdf"><img src="./images/slides-arch-design.svg" width="100%" alt="View the slides: ARCH Design Final Presentation (PDF)"></a>
-
 <!-- birds-eye-view -->
 <a href="https://github.com/kananahmadov2001/BEV-Mapping-360-Minimap-from-Street-Level-Views"><img src="./images/birds-eye-view-v2.svg" width="100%" alt="Bird's-Eye View Perception for Autonomous Driving: Combines four AI vision models to turn eight phone photos into a 360° overhead map of nearby cars, people and road signs. Python, PyTorch, OpenCV, Hugging Face."></a>
 
